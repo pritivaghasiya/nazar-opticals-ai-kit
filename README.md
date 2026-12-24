@@ -1,0 +1,1 @@
+# nazar-opticals-ai-kit
