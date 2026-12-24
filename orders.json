@@ -1,0 +1,42 @@
+[
+  {
+    "customer_name": "Farhan",
+    "frame": "Classic",
+    "lens": "single_vision",
+    "anti_glare": true,
+    "express": false,
+    "total_rs": 2370
+  },
+  {
+    "customer_name": "Meena",
+    "frame": "Basic",
+    "lens": "single_vision",
+    "anti_glare": false,
+    "express": true,
+    "total_rs": 1480
+  },
+  {
+    "customer_name": "Mr. Dholakia",
+    "frame": "Titanium",
+    "lens": "progressive",
+    "anti_glare": true,
+    "express": false,
+    "total_rs": 6610
+  },
+  {
+    "customer_name": "Riddhi",
+    "frame": "Classic",
+    "lens": "progressive",
+    "anti_glare": false,
+    "express": false,
+    "total_rs": 4400
+  },
+  {
+    "customer_name": "Kunal",
+    "frame": null,
+    "lens": null,
+    "anti_glare": true,
+    "express": false,
+    "total_rs": null
+  }
+]
